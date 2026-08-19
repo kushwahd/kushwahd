@@ -1,10 +1,10 @@
-Hi, I'm Diksha 👋
+## Hi, I'm Diksha 👋
 
 QA/SDET Lead | Test Automation & Quality Engineering | 11+ Years
 
 I build scalable automation frameworks and lead quality engineering initiatives across banking, payments, fintech, and healthcare domains — and I'm actively exploring how AI/LLM systems change what "testing" means.
 
-📍 Pune, India · 🔗 LinkedIn
+📍 Pune, India · 🔗 LinkedIn: https://www.linkedin.com/in/diksha-kushwah-00694b64/
 
 🔧 What I Do
 
